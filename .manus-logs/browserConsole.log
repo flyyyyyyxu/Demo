@@ -1,0 +1,113 @@
+[2026-04-18T15:45:03.233Z] {"timestamp":1776527101228,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T15:45:03.233Z] {"timestamp":1776527101316,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T16:59:17.774Z] {"timestamp":1776531555770,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T16:59:17.774Z] {"timestamp":1776531555774,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:13:26.824Z] {"timestamp":1776532404819,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:13:26.824Z] {"timestamp":1776532404837,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533333988,"level":"ERROR","args":["[vite]",{"type":"Error","message":"Importing a module script failed."}],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:180:83\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533333989,"level":"ERROR","args":["[vite]","Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:181:20\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533333991,"level":"DEBUG","args":["[vite]","hot updated: /src/App.tsx"],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533333991,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533334065,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533334068,"level":"DEBUG","args":["[vite]","hot updated: /src/components/Header.tsx"],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533334154,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533334155,"level":"DEBUG","args":["[vite]","hot updated: /src/components/HeroSection.tsx"],"stack":null}
+[2026-04-18T17:28:54.688Z] {"timestamp":1776533334249,"level":"ERROR","args":["[vite]",{"type":"Error","message":"Importing a module script failed."}],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:180:83\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334249,"level":"ERROR","args":["[vite]","Failed to reload /src/components/CTASection.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:181:20\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334249,"level":"ERROR","args":["[vite]",{"type":"Error","message":"Importing a module script failed."}],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:180:83\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334249,"level":"ERROR","args":["[vite]","Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:181:20\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334249,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334250,"level":"DEBUG","args":["[vite]","hot updated: /src/components/CTASection.tsx"],"stack":null}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334309,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334369,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334472,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334531,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:28:54.689Z] {"timestamp":1776533334531,"level":"LOG","args":["[vite] server connection lost. Polling for restart..."],"stack":null}
+[2026-04-18T17:28:57.174Z] {"timestamp":1776533335170,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:28:57.174Z] {"timestamp":1776533335176,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:30:37.579Z] {"timestamp":1776533435576,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:30:37.579Z] {"timestamp":1776533435602,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:30:39.689Z] {"timestamp":1776533437686,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:30:39.689Z] {"timestamp":1776533437697,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:30:45.160Z] {"timestamp":1776533444115,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:30:45.160Z] {"timestamp":1776533444126,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:30:46.756Z] {"timestamp":1776533445225,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:30:46.756Z] {"timestamp":1776533445240,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:30:48.828Z] {"timestamp":1776533446824,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:30:48.828Z] {"timestamp":1776533446840,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:30:52.268Z] {"timestamp":1776533450262,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:30:52.268Z] {"timestamp":1776533450281,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:31:38.189Z] {"timestamp":1776533496186,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:31:38.189Z] {"timestamp":1776533496212,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:31:40.527Z] {"timestamp":1776533498524,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:31:40.527Z] {"timestamp":1776533498538,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:32:56.559Z] {"timestamp":1776533574799,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:32:56.560Z] {"timestamp":1776533574800,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/NoteCraftDemo.tsx"],"stack":null}
+[2026-04-18T17:32:56.560Z] {"timestamp":1776533574974,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:32:56.560Z] {"timestamp":1776533574974,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/notecraft-demo.css"],"stack":null}
+[2026-04-18T17:35:21.900Z] {"timestamp":1776533720617,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:35:21.900Z] {"timestamp":1776533720631,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:35:23.988Z] {"timestamp":1776533721984,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:35:23.988Z] {"timestamp":1776533721993,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:35:26.643Z] {"timestamp":1776533720617,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:35:26.643Z] {"timestamp":1776533720631,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:35:28.931Z] {"timestamp":1776533726928,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:35:28.931Z] {"timestamp":1776533726949,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:36:49.206Z] {"timestamp":1776533807204,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:36:49.206Z] {"timestamp":1776533807226,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:39:33.271Z] {"timestamp":1776533971401,"level":"ERROR","args":["[vite]",{"type":"Error","message":"'text/html' is not a valid JavaScript MIME type."}],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:180:83\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:39:33.271Z] {"timestamp":1776533971408,"level":"ERROR","args":["[vite]","Failed to reload /src/pages/NoteCraftDemo.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:181:20\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:39:33.271Z] {"timestamp":1776533971437,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:39:33.271Z] {"timestamp":1776533971437,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/NoteCraftDemo.tsx"],"stack":null}
+[2026-04-18T17:39:35.273Z] {"timestamp":1776533974414,"level":"ERROR","args":["[vite]",{"type":"Error","message":"'text/html' is not a valid JavaScript MIME type."}],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:180:83\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:39:35.273Z] {"timestamp":1776533974415,"level":"ERROR","args":["[vite]","Failed to reload /src/pages/notecraft-demo.css. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"@http://10.103.136.91:3001/__manus__/debug-collector.js:391:46\nwarnFailedUpdate@http://10.103.136.91:3001/@vite/client:181:20\n@http://10.103.136.91:3001/@vite/client:212:26"}
+[2026-04-18T17:39:35.273Z] {"timestamp":1776533974438,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:39:35.273Z] {"timestamp":1776533974438,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/notecraft-demo.css"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072432,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072435,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/NoteCraftDemo.tsx"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072497,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072497,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/notecraft-demo.css"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072594,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072594,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/NoteCraftDemo.tsx"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072696,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:41:13.309Z] {"timestamp":1776534072696,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/notecraft-demo.css"],"stack":null}
+[2026-04-18T17:42:26.926Z] {"timestamp":1776534145628,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:42:26.927Z] {"timestamp":1776534145640,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:42:29.017Z] {"timestamp":1776534147014,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:42:29.017Z] {"timestamp":1776534147021,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699578,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699579,"level":"DEBUG","args":["[vite]","hot updated: /src/components/HeroSection.tsx"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699760,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699760,"level":"DEBUG","args":["[vite]","hot updated: /src/App.tsx"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699845,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699846,"level":"DEBUG","args":["[vite]","hot updated: /src/components/Header.tsx"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699877,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699877,"level":"DEBUG","args":["[vite]","hot updated: /src/components/CTASection.tsx"],"stack":null}
+[2026-04-18T17:51:39.953Z] {"timestamp":1776534699877,"level":"LOG","args":["[vite] server connection lost. Polling for restart..."],"stack":null}
+[2026-04-18T17:51:41.422Z] {"timestamp":1776534700294,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:51:41.422Z] {"timestamp":1776534700300,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:51:42.615Z] {"timestamp":1776534701462,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:51:42.615Z] {"timestamp":1776534701471,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:51:44.706Z] {"timestamp":1776534702703,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:51:44.706Z] {"timestamp":1776534702713,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:51:52.269Z] {"timestamp":1776534710266,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:51:52.269Z] {"timestamp":1776534710269,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:52:03.627Z] {"timestamp":1776534721623,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:52:03.627Z] {"timestamp":1776534721628,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:56:52.751Z] {"timestamp":1776535011677,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:56:52.751Z] {"timestamp":1776535011692,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:56:54.810Z] {"timestamp":1776535012807,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:56:54.810Z] {"timestamp":1776535012818,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:56:54.843Z] {"timestamp":1776535012807,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:56:54.843Z] {"timestamp":1776535012818,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T17:56:55.848Z] {"timestamp":1776535011677,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T17:56:55.848Z] {"timestamp":1776535011692,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T18:05:14.555Z] {"timestamp":1776535513763,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T18:05:14.555Z] {"timestamp":1776535513777,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T18:05:16.635Z] {"timestamp":1776535514632,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T18:05:16.635Z] {"timestamp":1776535514646,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T18:05:28.642Z] {"timestamp":1776535526985,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-18T18:10:46.623Z] {"timestamp":1776535845128,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T18:10:46.623Z] {"timestamp":1776535845207,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-18T18:10:48.679Z] {"timestamp":1776535846675,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-18T18:10:48.679Z] {"timestamp":1776535846681,"level":"DEBUG","args":["[vite] connected."],"stack":null}

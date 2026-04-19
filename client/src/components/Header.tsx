@@ -13,7 +13,7 @@ const navItems = [
   { label: "产品介绍", href: "#hero" },
   { label: "创作流程", href: "#workflow" },
   { label: "示例结果", href: "#result" },
-  { label: "立即体验", href: "#cta" },
+  { label: "立即体验", href: "/notecraft-demo" },
 ];
 
 export default function Header() {
@@ -61,12 +61,14 @@ export default function Header() {
         {/* Desktop CTA */}
         <div className="hidden md:flex items-center gap-3">
           <Button
+            asChild
             size="sm"
             className="bg-primary hover:bg-primary/90 text-white shadow-sm shadow-primary/20 hover:shadow-md hover:shadow-primary/25 transition-all"
-            onClick={() => document.getElementById("cta")?.scrollIntoView({ behavior: "smooth" })}
           >
-            <Sparkles className="w-3.5 h-3.5 mr-1.5" />
-            开始生成
+            <a href="/notecraft-demo">
+              <Sparkles className="w-3.5 h-3.5 mr-1.5" />
+              开始生成
+            </a>
           </Button>
         </div>
 
@@ -100,15 +102,19 @@ export default function Header() {
                 </a>
               ))}
               <Button
+                asChild
                 size="sm"
                 className="mt-2 bg-primary hover:bg-primary/90 text-white shadow-sm"
-                onClick={() => {
-                  setMobileOpen(false);
-                  document.getElementById("cta")?.scrollIntoView({ behavior: "smooth" });
-                }}
               >
-                <Sparkles className="w-3.5 h-3.5 mr-1.5" />
-                开始生成
+                <a
+                  href="/notecraft-demo"
+                  onClick={() => {
+                    setMobileOpen(false);
+                  }}
+                >
+                  <Sparkles className="w-3.5 h-3.5 mr-1.5" />
+                  开始生成
+                </a>
               </Button>
             </div>
           </motion.div>

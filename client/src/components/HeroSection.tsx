@@ -67,12 +67,14 @@ export default function HeroSection() {
 
             <div className="flex flex-wrap gap-3">
               <Button
+                asChild
                 size="lg"
                 className="bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/25 px-6 h-12"
-                onClick={() => document.getElementById("cta")?.scrollIntoView({ behavior: "smooth" })}
               >
-                立即体验
-                <ArrowRight className="w-4 h-4 ml-1.5" />
+                <a href="/notecraft-demo">
+                  立即体验
+                  <ArrowRight className="w-4 h-4 ml-1.5" />
+                </a>
               </Button>
               <Button
                 size="lg"
